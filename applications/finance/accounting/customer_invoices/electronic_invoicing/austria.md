@@ -1,0 +1,75 @@
+> Source: https://www.odoo.com/documentation/19.0/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html
+
+---
+
+[docs](../../../../../index.html)
+[Try Odoo for FREE](https://odoo.com/trial)
+
+- [DE](https://www.odoo.com/documentation/19.0/de/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [ES](https://www.odoo.com/documentation/19.0/es/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [ES (LATAM)](https://www.odoo.com/documentation/19.0/es_419/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [FR](https://www.odoo.com/documentation/19.0/fr/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [ID](https://www.odoo.com/documentation/19.0/id/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [IT](https://www.odoo.com/documentation/19.0/it/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [JA](https://www.odoo.com/documentation/19.0/ja/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [KR](https://www.odoo.com/documentation/19.0/ko/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [NL](https://www.odoo.com/documentation/19.0/nl/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [PT](https://www.odoo.com/documentation/19.0/pt_BR/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [RO](https://www.odoo.com/documentation/19.0/ro/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [SV](https://www.odoo.com/documentation/19.0/sv/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [TH](https://www.odoo.com/documentation/19.0/th/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [VI](https://www.odoo.com/documentation/19.0/vi/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [ZH (CN)](https://www.odoo.com/documentation/19.0/zh_CN/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [ZH (TW)](https://www.odoo.com/documentation/19.0/zh_TW/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+
+- [Master](https://www.odoo.com/documentation/master/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [Odoo 19.1](https://www.odoo.com/documentation/saas-19.1/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [Odoo 18](https://www.odoo.com/documentation/18.0/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+- [Odoo 17](https://www.odoo.com/documentation/17.0/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.html)
+
+### Navigation
+
+- [ index](../../../../../genindex.html)
+- [modules](../../../../../py-modindex.html)|
+- [Odoo 19.0 documentation](../../../../../index.html)»
+- [Odoo electronic invoicing in Austria]()
+
+# Odoo electronic invoicing in Austria[](#odoo-electronic-invoicing-in-austria)
+
+Odoo Invoicing is your trusted partner for safe, efficient, and legally compliant e-invoicing solutions tailored to Austria’s regulatory standards, and compatible with the European[ Peppol](https://peppol.org/about/)framework.
+
+## Legal framework for e-invoicing in Austria[](#legal-framework-for-e-invoicing-in-austria)
+
+In Austria, businesses must adhere to e-invoicing laws that ensure secure, authentic, and storable transactions. The main regulation governing e-invoicing requirements in Austria is the[ Austrian VAT Act (UStG)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004873)and its related e-invoicing standards for public procurement ([BGBI. I Nr. 32/2019](https://360.lexisnexis.at/d/rechtsnorm-ris/32_bundesgesetz_mit_dem_das_beamten_dienstrechtsge/b_bgbl_2019_2019_I_32_46c550bf37)), which aligns with[ EU Directive 2014/55/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0055). These laws mandate that all businesses engaged in B2G transactions must use e-invoicing, and increasingly, e-invoicing is encouraged for B2B transactions to improve tax compliance and transparency.
+
+## Compliance with Austrian e-invoicing regulations[](#compliance-with-austrian-e-invoicing-regulations)
+
+Odoo Invoicing makes it easy for businesses to send, store, and ensure the integrity of their invoices. Here is how Odoo ensures compliance:
+
+- 
+
+**Supported format**: Odoo supports standard e-invoice formats such as PDF with digital signatures and XML in UBL format, which are fully compatible with e-rechnung.gv.at, Austria’s central electronic invoicing platform for public procurement transactions. Any platform can be used if connected to the authentication services of the Federal Service Portal (USP) e-rechnung.gv.at for e-invoicing transmission.
+
+- 
+
+**Secure storage and retrieval**: In accordance with the Austrian requirement to store invoices for a minimum of seven years, Odoo securely archives all invoices in a tamper-proof system, ensuring that they can be easily retrieved during audits.
+
+- 
+
+**Automatic VAT calculation and reporting**: Odoo Invoicing helps businesses stay in line with Austrian VAT requirements by automatically calculating and including VAT in invoices and ensuring that each invoice follows the legal format for B2B and B2G transactions.
+
+See also
+
+[ Austria fiscal localization documentation](../../../fiscal_localizations/austria.html)
+
+Disclaimer
+
+ This page provides an overview of Austrian e-invoicing laws and how Odoo Invoicing supports compliance with the Austrian VAT Act (UStG) and related regulations. It does does not constitute legal advice. We recommend consulting with a tax advisor or legal professional familiar with Austrian e-invoicing regulations to ensure full compliance tailored to your specific business requirements.
+[**Edit on GitHub](https://github.com/odoo/documentation/edit/19.0/content/applications/finance/accounting/customer_invoices/electronic_invoicing/austria.rst)
+
+### Navigation
+
+- [ index](../../../../../genindex.html)
+- [modules](../../../../../py-modindex.html)|
+- [Odoo 19.0 documentation](../../../../../index.html)»
+- [Odoo electronic invoicing in Austria]()
